@@ -1,0 +1,32 @@
+{
+  "product": "TC 影音娛樂中心",
+  "issuedAt": "2026-11-28T14:30:07.449Z",
+  "platforms": {
+    "tv": {
+      "package": "tw.tc.avcenter.tv",
+      "versionCode": 58,
+      "versionName": "1.28.9",
+      "notes": [
+        "電視版自動更新：開啟時自動檢查，免輸入網址",
+        "顯示更新內容與一鍵更新",
+        "硬碟插拔後自動重新檢查已選的歌曲資料夾"
+      ],
+      "url": "files/TC_AV_TV_1.28.9.apk",
+      "sha256": "381ac5688ea76f8d5d72cd57c10109375fc1b4c00fae8f929cb4c7884addddc9",
+      "size": 12435604
+    },
+    "win": {
+      "package": "tc-av-center",
+      "versionCode": 334,
+      "versionName": "3.33.1",
+      "notes": [
+        "電腦版新增程式更新，與電視版共用發布資訊",
+        "更新前自動備份，失敗自動還原",
+        "不動曲庫、錄音與設定"
+      ],
+      "url": "files/TC_AV_PC_3.33.1.zip",
+      "sha256": "cce74ab10181ed03c6c0bdc3627ec59bf89c3449262428b1404a23d670e8c9ac",
+      "size": 65096
+    }
+  }
+}
